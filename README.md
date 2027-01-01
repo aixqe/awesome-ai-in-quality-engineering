@@ -17,7 +17,6 @@ Tools built around AI from the start: they generate, execute, and maintain tests
 - [Test-Lab](https://www.test-lab.ai) — Plain-English test plans executed by an AI browser agent; exports the Playwright scripts so you own the artifacts.
 - [Cotton](https://www.heycotton.app/testing) — AI website testing that writes and runs checks in Chrome, repeats each bug to identify what triggers it, and produces bug reports with steps, evidence, and video.
 
-
 ## AI-augmented tools
 
 AI layered onto human-authored automation — for teams with existing Selenium/Playwright estates to preserve.
